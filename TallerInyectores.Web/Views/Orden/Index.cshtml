@@ -1,0 +1,28 @@
+@model List<TallerInyectores.Entities.Orden>
+@{ ViewData["Title"] = "Órdenes de Trabajo"; }
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2><i class="bi bi-clipboard2-check"></i> Órdenes de Trabajo</h2>
+    <a asp-action="Crear" class="btn btn-primary"><i class="bi bi-plus-circle"></i> Nueva Orden</a>
+</div>
+<div class="btn-group mb-3">
+    <a asp-action="Index" class="btn btn-outline-secondary @(ViewBag.EstadoFiltro==null?"active":"")">Todas</a>
+    <a asp-action="Index" asp-route-estado="Pendiente"  class="btn btn-outline-warning  @(ViewBag.EstadoFiltro=="Pendiente" ?"active":"")">Pendientes</a>
+    <a asp-action="Index" asp-route-estado="En Proceso" class="btn btn-outline-info     @(ViewBag.EstadoFiltro=="En Proceso"?"active":"")">En Proceso</a>
+    <a asp-action="Index" asp-route-estado="Terminado"  class="btn btn-outline-success  @(ViewBag.EstadoFiltro=="Terminado" ?"active":"")">Terminadas</a>
+    <a asp-action="Index" asp-route-estado="Pagado"     class="btn btn-outline-dark     @(ViewBag.EstadoFiltro=="Pagado"    ?"active":"")">Pagadas</a>
+</div>
+<table class="table table-hover table-bordered">
+    <thead class="table-dark"><tr><th>#</th><th>Cliente</th><th>Técnico</th><th>Ingreso</th><th>Estado</th><th>Total</th><th></th></tr></thead>
+    <tbody>
+    @foreach (var o in Model)
+    {
+        <tr>
+            <td>@o.IdOrden</td><td>@o.NombreCliente</td><td>@o.NombreMecanico</td>
+            <td>@o.FechaIngreso.ToString("dd/MM/yyyy")</td>
+            <td>@{ var b=o.Estado switch{"Pendiente"=>"warning","En Proceso"=>"info","Terminado"=>"success","Pagado"=>"dark",_=>"secondary"}; }<span class="badge bg-@b">@o.Estado</span></td>
+            <td class="text-end">S/ @o.Total.ToString("N2")</td>
+            <td><a asp-action="Detalle" asp-route-id="@o.IdOrden" class="btn btn-sm btn-primary"><i class="bi bi-eye"></i></a></td>
+        </tr>
+    }
+    </tbody>
+</table>

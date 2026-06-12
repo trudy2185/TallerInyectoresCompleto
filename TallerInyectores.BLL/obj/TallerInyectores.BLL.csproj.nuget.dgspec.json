@@ -1,0 +1,229 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.BLL\\TallerInyectores.BLL.csproj": {}
+  },
+  "projects": {
+    "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.BLL\\TallerInyectores.BLL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.BLL\\TallerInyectores.BLL.csproj",
+        "projectName": "TallerInyectores.BLL",
+        "projectPath": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.BLL\\TallerInyectores.BLL.csproj",
+        "packagesPath": "C:\\Users\\Toshiba\\.nuget\\packages\\",
+        "outputPath": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.BLL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Toshiba\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\MicroFocus.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files (x86)\\Rocket Software\\Visual COBOL\\NuGetPackages": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.DAL\\TallerInyectores.DAL.csproj": {
+                "projectPath": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.DAL\\TallerInyectores.DAL.csproj"
+              },
+              "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.Entities\\TallerInyectores.Entities.csproj": {
+                "projectPath": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.Entities\\TallerInyectores.Entities.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.DAL\\TallerInyectores.DAL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.DAL\\TallerInyectores.DAL.csproj",
+        "projectName": "TallerInyectores.DAL",
+        "projectPath": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.DAL\\TallerInyectores.DAL.csproj",
+        "packagesPath": "C:\\Users\\Toshiba\\.nuget\\packages\\",
+        "outputPath": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.DAL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Toshiba\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\MicroFocus.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files (x86)\\Rocket Software\\Visual COBOL\\NuGetPackages": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.Entities\\TallerInyectores.Entities.csproj": {
+                "projectPath": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.Entities\\TallerInyectores.Entities.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.8.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.Entities\\TallerInyectores.Entities.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.Entities\\TallerInyectores.Entities.csproj",
+        "projectName": "TallerInyectores.Entities",
+        "projectPath": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.Entities\\TallerInyectores.Entities.csproj",
+        "packagesPath": "C:\\Users\\Toshiba\\.nuget\\packages\\",
+        "outputPath": "E:\\Ciclo V Cibertec ModuloII\\DAM I\\Proyecto\\TallerInyectores_Completo\\TallerInyectores.Entities\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Toshiba\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\MicroFocus.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files (x86)\\Rocket Software\\Visual COBOL\\NuGetPackages": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+@model TallerInyectores.Entities.Usuario
+@{ ViewData["Title"] = "Cambiar Contraseña"; }
+<h2><i class="bi bi-key"></i> Cambiar Contraseña - @Model.Nombre</h2><hr/>
+<form asp-action="CambiarClave" method="post">
+    <input type="hidden" name="idUsuario" value="@Model.IdUsuario"/>
+    <div class="row g-3">
+        <div class="col-md-6"><label class="form-label">Nueva Contraseña</label><input type="password" name="nuevaClave" class="form-control" required minlength="4"/></div>
+        <div class="col-md-6"><label class="form-label">Confirmar</label><input type="password" name="confirmar" class="form-control" required minlength="4"/></div>
+    </div>
+    <div class="mt-3"><button type="submit" class="btn btn-success"><i class="bi bi-save"></i> Cambiar</button> <a asp-action="Index" class="btn btn-secondary">Cancelar</a></div>
+</form>

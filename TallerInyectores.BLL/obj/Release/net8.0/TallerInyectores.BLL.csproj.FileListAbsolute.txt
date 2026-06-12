@@ -1,0 +1,17 @@
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\bin\Release\net8.0\TallerInyectores.BLL.deps.json
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\bin\Release\net8.0\TallerInyectores.BLL.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\bin\Release\net8.0\TallerInyectores.BLL.pdb
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\bin\Release\net8.0\TallerInyectores.DAL.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\bin\Release\net8.0\TallerInyectores.Entities.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\bin\Release\net8.0\TallerInyectores.DAL.pdb
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\bin\Release\net8.0\TallerInyectores.Entities.pdb
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\obj\Release\net8.0\TallerInyectores.BLL.csproj.AssemblyReference.cache
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\obj\Release\net8.0\TallerInyectores.BLL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\obj\Release\net8.0\TallerInyectores.BLL.AssemblyInfoInputs.cache
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\obj\Release\net8.0\TallerInyectores.BLL.AssemblyInfo.cs
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\obj\Release\net8.0\TallerInyectores.BLL.csproj.CoreCompileInputs.cache
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\obj\Release\net8.0\TallerIn.7075D787.Up2Date
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\obj\Release\net8.0\TallerInyectores.BLL.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\obj\Release\net8.0\refint\TallerInyectores.BLL.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\obj\Release\net8.0\TallerInyectores.BLL.pdb
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.BLL\obj\Release\net8.0\ref\TallerInyectores.BLL.dll

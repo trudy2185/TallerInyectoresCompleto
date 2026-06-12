@@ -1,0 +1,6 @@
+wwwroot\css\bootstrap.min.css
+wwwroot\css\bootstrap-icons.css
+wwwroot\css\fonts\bootstrap-icons.woff
+wwwroot\css\fonts\bootstrap-icons.woff2
+wwwroot\img\sin-foto.svg
+wwwroot\js\bootstrap.bundle.min.js

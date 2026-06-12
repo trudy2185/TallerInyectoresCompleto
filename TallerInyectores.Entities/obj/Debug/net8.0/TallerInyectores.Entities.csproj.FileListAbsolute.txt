@@ -1,0 +1,11 @@
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\bin\Debug\net8.0\TallerInyectores.Entities.deps.json
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\bin\Debug\net8.0\TallerInyectores.Entities.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\bin\Debug\net8.0\TallerInyectores.Entities.pdb
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\obj\Debug\net8.0\TallerInyectores.Entities.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\obj\Debug\net8.0\TallerInyectores.Entities.AssemblyInfoInputs.cache
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\obj\Debug\net8.0\TallerInyectores.Entities.AssemblyInfo.cs
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\obj\Debug\net8.0\TallerInyectores.Entities.csproj.CoreCompileInputs.cache
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\obj\Debug\net8.0\TallerInyectores.Entities.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\obj\Debug\net8.0\refint\TallerInyectores.Entities.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\obj\Debug\net8.0\TallerInyectores.Entities.pdb
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.Entities\obj\Debug\net8.0\ref\TallerInyectores.Entities.dll

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "TallerInyectores.Web\\TallerInyectores.Web.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TallerInyectores.API\\TallerInyectores.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

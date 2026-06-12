@@ -1,0 +1,15 @@
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\bin\Debug\net8.0\TallerInyectores.DAL.deps.json
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\bin\Debug\net8.0\TallerInyectores.DAL.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\bin\Debug\net8.0\TallerInyectores.DAL.pdb
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\bin\Debug\net8.0\TallerInyectores.Entities.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\bin\Debug\net8.0\TallerInyectores.Entities.pdb
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\obj\Debug\net8.0\TallerInyectores.DAL.csproj.AssemblyReference.cache
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\obj\Debug\net8.0\TallerInyectores.DAL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\obj\Debug\net8.0\TallerInyectores.DAL.AssemblyInfoInputs.cache
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\obj\Debug\net8.0\TallerInyectores.DAL.AssemblyInfo.cs
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\obj\Debug\net8.0\TallerInyectores.DAL.csproj.CoreCompileInputs.cache
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\obj\Debug\net8.0\TallerIn.0E4CD12E.Up2Date
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\obj\Debug\net8.0\TallerInyectores.DAL.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\obj\Debug\net8.0\refint\TallerInyectores.DAL.dll
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\obj\Debug\net8.0\TallerInyectores.DAL.pdb
+E:\Ciclo V Cibertec ModuloII\DAM I\Proyecto\TallerInyectores_Completo\TallerInyectores.DAL\obj\Debug\net8.0\ref\TallerInyectores.DAL.dll

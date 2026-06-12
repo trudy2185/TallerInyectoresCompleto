@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>@ViewData["Title"] - Taller de Inyectores</title>
+    <link rel="stylesheet" href="/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="/css/bootstrap-icons.css"/>
+</head>
+<body>
+@if (Context.Session.GetInt32("IdUsuario") != null)
+{
+    var esAdmin = Context.Session.GetInt32("IdRol") == 1;
+    var nombre  = Context.Session.GetString("Nombre");
+    var rol     = Context.Session.GetString("NombreRol");
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#0284c7">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" asp-controller="Dashboard" asp-action="Index">
+                <i class="bi bi-gear-wide-connected"></i> Taller de Inyectores
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto">
+                        @if (esAdmin)
+                        {
+                            <li class="nav-item"><a class="nav-link" asp-controller="Dashboard" asp-action="Index"><i class="bi bi-speedometer2"></i> Dashboard</a></li>
+                        }
+                    <li class="nav-item"><a class="nav-link" asp-controller="Orden" asp-action="Index"><i class="bi bi-clipboard2-check"></i> Órdenes</a></li>
+                    <li class="nav-item"><a class="nav-link" asp-controller="Cliente" asp-action="Index"><i class="bi bi-people"></i> Clientes</a></li>
+                    <li class="nav-item"><a class="nav-link" asp-controller="Inyector" asp-action="Index"><i class="bi bi-cpu"></i> Inyectores</a></li>
+                    <li class="nav-item"><a class="nav-link" asp-controller="Recibo" asp-action="Index"><i class="bi bi-receipt"></i> Recibos</a></li>
+                    @if (esAdmin)
+                    {
+                        <li class="nav-item"><a class="nav-link" asp-controller="Mecanico" asp-action="Index"><i class="bi bi-person-gear"></i> Mecánicos</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Servicio" asp-action="Index"><i class="bi bi-tools"></i> Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Reporte" asp-action="Index"><i class="bi bi-bar-chart"></i> Reportes</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Usuario" asp-action="Index"><i class="bi bi-people-fill"></i> Usuarios</a></li>
+                    }
+                </ul>
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                            <i class="bi bi-person-circle"></i> @nombre
+                            <span class="badge @(esAdmin ? "bg-warning text-dark" : "bg-light text-dark") ms-1">@rol</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" asp-controller="Login" asp-action="Salir"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+}
+<div class="container mt-4">
+    @if (TempData["Exito"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show">
+            <i class="bi bi-check-circle"></i> @TempData["Exito"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show">
+            <i class="bi bi-exclamation-triangle"></i> @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+    @RenderBody()
+</div>
+<script src="/js/bootstrap.bundle.min.js"></script>
+@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

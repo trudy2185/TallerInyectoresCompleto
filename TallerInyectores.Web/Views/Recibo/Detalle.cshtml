@@ -1,0 +1,66 @@
+@model TallerInyectores.Entities.Recibo
+@{ ViewData["Title"] = $"Recibo {Model.NumeroRecibo}"; }
+<div class="card shadow-sm">
+    <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
+        <h5 class="mb-0"><i class="bi bi-receipt"></i> Recibo @Model.NumeroRecibo</h5>
+        <span>@Model.FechaPago.ToString("dd/MM/yyyy HH:mm")</span>
+    </div>
+    <div class="card-body">
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <h6 class="text-muted">Cliente</h6>
+                <p class="mb-0 fw-bold">@Model.NombreCliente</p>
+                <p class="mb-0">DNI: @Model.DNICliente</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <h6 class="text-muted">Técnico</h6>
+                <p class="mb-0 fw-bold">@Model.NombreMecanico</p>
+                <p class="mb-0">Orden #@Model.IdOrden</p>
+            </div>
+        </div>
+        <hr/>
+        @if (Model.Inyectores.Any())
+        {
+            <h6>Inyectores</h6>
+            <table class="table table-sm table-bordered mb-3">
+                <thead class="table-light"><tr><th>Modelo</th><th>Marca</th><th class="text-center">Cantidad</th></tr></thead>
+                <tbody>@foreach(var i in Model.Inyectores){<tr><td>@i.ModeloInyector</td><td>@i.MarcaInyector</td><td class="text-center">@i.Cantidad</td></tr>}</tbody>
+            </table>
+        }
+        @if (Model.Servicios.Any())
+        {
+            <h6>Servicios realizados</h6>
+            <table class="table table-sm table-bordered mb-3">
+                <thead class="table-light"><tr><th>Servicio</th><th>Cant.</th><th class="text-end">Precio</th><th class="text-end">Subtotal</th></tr></thead>
+                <tbody>@foreach(var s in Model.Servicios){<tr><td>@s.NombreServicio</td><td>@s.Cantidad</td><td class="text-end">S/ @s.PrecioUnitario.ToString("N2")</td><td class="text-end">S/ @s.Subtotal.ToString("N2")</td></tr>}</tbody>
+            </table>
+        }
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card border-info">
+                    <div class="card-body">
+                        <h6 class="text-muted">Forma de Pago</h6>
+                        <h4 class="mb-0"><span class="badge bg-info text-dark">@Model.MetodoPago</span></h4>
+                        @if (!string.IsNullOrWhiteSpace(Model.NumOperacion))
+                        {
+                            <p class="mb-0 mt-2">N° Operación: <strong>@Model.NumOperacion</strong></p>
+                        }
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card bg-dark text-white">
+                    <div class="card-body text-center">
+                        <h6>TOTAL PAGADO</h6>
+                        <h2 class="mb-0">S/ @Model.Monto.ToString("N2")</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card-footer d-flex gap-2">
+        <a asp-action="DescargarPdf" asp-route-id="@Model.IdRecibo" class="btn btn-danger"><i class="bi bi-file-pdf"></i> Descargar PDF</a>
+        <a asp-controller="Orden" asp-action="Detalle" asp-route-id="@Model.IdOrden" class="btn btn-secondary">Ver orden</a>
+        <a asp-action="Index" class="btn btn-outline-dark"><i class="bi bi-arrow-left"></i> Volver</a>
+    </div>
+</div>
