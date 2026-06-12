@@ -20,7 +20,7 @@
 | Usuario    | Contraseña | Rol           |
 |------------|------------|---------------|
 | admin      | admin123   | Administrador |
-| recep      | user123    | Usuario       |
+| user       | user123    | Usuario       |
 
 ---
 
@@ -28,13 +28,13 @@
 | Módulo       | Admin | Usuario |
 |--------------|:-----:|:-------:|
 | Clientes     | CRUD  | Solo crear |
-| Mecánicos    | CRUD  | ❌ |
+| Mecánicos    | CRUD  | No |
 | Inyectores   | CRUD  | Solo crear |
-| Servicios    | CRUD  | ❌ |
+| Servicios    | CRUD  | No |
 | Órdenes      | Todo  | Todo |
 | Recibos      | Todo  | Todo |
-| Reportes     | ✅   | ❌ |
-| Usuarios     | ✅   | ❌ |
+| Reportes     | Si   | No |
+| Usuarios     | Si   | No |
 
 ---
 
